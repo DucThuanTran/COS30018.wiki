@@ -17,4 +17,5 @@ Simply run the main script to execute the stock prediction:
 bash
 Copy code
 python main.py
-That's it! The script will handle everything, from data loading to generating predictions.
+
+The script will handle everything, from data loading to generating predictions.
